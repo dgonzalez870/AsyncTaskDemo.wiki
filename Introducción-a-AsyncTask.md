@@ -121,4 +121,4 @@ public class AsyncTaskDemoActivity extends Activity {
 
 Nótese que en el Activity se ha implementado un método `iniciarTarea` que está asociado al botón de la vista.
 
-![Inicio](/capturas/inicio.png)![progreso](/capturas/progreso.png)![finalizada](/capturas/finalizada.png)
+![Inicio](https://github.com/dgonzalez870/AsyncTaskDemo/blob/master/capturas/inicio.png)![progreso](https://github.com/dgonzalez870/AsyncTaskDemo/blob/master/capturas/progreso.png)![finalizada](https://github.com/dgonzalez870/AsyncTaskDemo/blob/master/capturas/finalizada.png)
